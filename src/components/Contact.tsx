@@ -171,7 +171,7 @@ export default function Contact() {
             <div className="bg-green-600 text-white p-8 rounded-lg">
             <h3 className="text-2xl font-bold mb-4">Ready to Start Your Recovery Journey?</h3>
             <p className="text-green-100 mb-6">
-              Don't wait to get the help you need. Contact us today to schedule your consultation.
+              Don&apos;t wait to get the help you need. Contact us today to schedule your consultation.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a

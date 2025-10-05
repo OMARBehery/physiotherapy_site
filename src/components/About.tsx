@@ -16,7 +16,7 @@ export default function About() {
               </p>
               <p>
                 At RahmaFit, we are more than just a clinic. We are a community committed to 
-                supporting you on your journey to better health. Whether you're recovering 
+                supporting you on your journey to better health. Whether you&apos;re recovering 
                 from an injury, managing a chronic condition, or looking to improve your 
                 overall well-being, we are here to help you every step of the way.
               </p>
